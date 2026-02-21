@@ -1,0 +1,23 @@
+.calc{
+    width: 500px;
+    height: 568px;
+    background: grey;
+    margin-left: 504px;
+    margin-top: 100px;
+}
+#text{
+    width: 417px;
+    height: 54px;
+    margin-left: 33px;
+    margin-top: 14px;
+    pointer-events: none;
+}
+.row{
+    padding-left: 22px;
+    margin-top: 12px;
+    padding-top: 22px;
+}
+.but{
+    width: 111px;
+    height: 53px;
+}

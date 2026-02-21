@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NDiox-hi</title>
+    <link rel="stylesheet" href="calc.css">
+    <script src="calc.js"></script>
+</head>
+<body>
+    <div class="main-body">
+        <div class="calc">
+            <div class="screen">
+                <input type="text" id="text">
+            </div>
+             <button onclick="butclr()" class="but" style="margin-left: 22px; margin-top: 10px;">CLR</button>
+            <div class="row">
+            <button onclick="butclk(7)" class="but">7</button>
+            <button onclick="butclk(8)" class="but">8</button>
+            <button onclick="butclk(9)" class="but">9</button>
+            <button onclick="butclk('/')" class="but">/</button>
+            </div>
+            <div class="row">
+            <button onclick="butclk(4)" class="but">4</button>
+            <button onclick="butclk(5)" class="but">5</button>
+            <button onclick="butclk(6)" class="but">6</button>
+            <button onclick="butclk('*')" class="but">x</button>
+            </div>
+            <div class="row">
+            <button onclick="butclk(1)" class="but">1</button>
+            <button onclick="butclk(2)" class="but">2</button>
+            <button onclick="butclk(3)" class="but">3</button>
+            <button onclick="butclk('+')" class="but">+</button>
+            </div>
+            <div class="row">
+            <button onclick="butclk('.')" class="but">.</button>
+            <button onclick="butclk(0)" class="but">0</button>
+            <button onclick="butclk('-')" class="but">-</button>
+            <button onclick="equal()" class="but">=</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
